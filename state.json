@@ -1,6 +1,6 @@
 {
-  "total_generated": 218,
-  "last_reciter_idx": 8,
+  "total_generated": 219,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2184,6 +2184,16 @@
       "duration": 60.9,
       "video_id": null,
       "date": "2026-11-28 14:34:32"
+    },
+    {
+      "surah": 108,
+      "surah_name": "الكوثر",
+      "start_ayah": 1,
+      "end_ayah": 3,
+      "reciter": "سعد الغامدي",
+      "duration": 14.5,
+      "video_id": null,
+      "date": "2026-11-28 19:04:52"
     }
   ]
 }
