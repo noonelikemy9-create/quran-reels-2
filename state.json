@@ -1,6 +1,6 @@
 {
-  "total_generated": 222,
-  "last_reciter_idx": 12,
+  "total_generated": 223,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2224,6 +2224,16 @@
       "duration": 57.1,
       "video_id": null,
       "date": "2026-11-29 14:35:34"
+    },
+    {
+      "surah": 8,
+      "surah_name": "الأنفال",
+      "start_ayah": 29,
+      "end_ayah": 30,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 43.6,
+      "video_id": null,
+      "date": "2026-11-29 19:32:08"
     }
   ]
 }
