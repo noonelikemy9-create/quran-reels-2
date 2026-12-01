@@ -1,6 +1,6 @@
 {
-  "total_generated": 227,
-  "last_reciter_idx": 3,
+  "total_generated": 228,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2274,6 +2274,16 @@
       "duration": 36.2,
       "video_id": null,
       "date": "2026-12-01 00:16:21"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 2,
+      "end_ayah": 10,
+      "reciter": "محمود خليل الحصري",
+      "duration": 60.2,
+      "video_id": null,
+      "date": "2026-12-01 07:49:36"
     }
   ]
 }
