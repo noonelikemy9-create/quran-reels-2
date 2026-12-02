@@ -1,6 +1,6 @@
 {
-  "total_generated": 232,
-  "last_reciter_idx": 8,
+  "total_generated": 233,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2324,6 +2324,16 @@
       "duration": 41.0,
       "video_id": null,
       "date": "2026-12-02 14:30:59"
+    },
+    {
+      "surah": 22,
+      "surah_name": "الحج",
+      "start_ayah": 36,
+      "end_ayah": 37,
+      "reciter": "سعد الغامدي",
+      "duration": 56.9,
+      "video_id": null,
+      "date": "2026-12-02 21:51:53"
     }
   ]
 }
