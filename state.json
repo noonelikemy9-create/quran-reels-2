@@ -1,6 +1,6 @@
 {
-  "total_generated": 231,
-  "last_reciter_idx": 7,
+  "total_generated": 232,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2314,6 +2314,16 @@
       "duration": 41.4,
       "video_id": null,
       "date": "2026-12-02 09:21:44"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 8,
+      "end_ayah": 11,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 41.0,
+      "video_id": null,
+      "date": "2026-12-02 14:30:59"
     }
   ]
 }
