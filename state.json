@@ -1,6 +1,6 @@
 {
-  "total_generated": 230,
-  "last_reciter_idx": 6,
+  "total_generated": 231,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2304,6 +2304,16 @@
       "duration": 29.1,
       "video_id": null,
       "date": "2026-12-02 00:20:53"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 11,
+      "end_ayah": 19,
+      "reciter": "سعود الشريم",
+      "duration": 41.4,
+      "video_id": null,
+      "date": "2026-12-02 09:21:44"
     }
   ]
 }
