@@ -1,6 +1,6 @@
 {
-  "total_generated": 229,
-  "last_reciter_idx": 5,
+  "total_generated": 230,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2294,6 +2294,16 @@
       "duration": 78.6,
       "video_id": null,
       "date": "2026-12-01 16:25:03"
+    },
+    {
+      "surah": 102,
+      "surah_name": "التكاثر",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "ماهر المعيقلي",
+      "duration": 29.1,
+      "video_id": null,
+      "date": "2026-12-02 00:20:53"
     }
   ]
 }
