@@ -1,6 +1,6 @@
 {
-  "total_generated": 234,
-  "last_reciter_idx": 10,
+  "total_generated": 235,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2344,6 +2344,16 @@
       "duration": 39.0,
       "video_id": null,
       "date": "2026-12-03 05:37:08"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 1,
+      "end_ayah": 11,
+      "reciter": "ناصر القطامي",
+      "duration": 59.2,
+      "video_id": null,
+      "date": "2026-12-03 13:46:04"
     }
   ]
 }
