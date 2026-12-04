@@ -1,6 +1,6 @@
 {
-  "total_generated": 237,
-  "last_reciter_idx": 13,
+  "total_generated": 238,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2374,6 +2374,16 @@
       "duration": 60.5,
       "video_id": null,
       "date": "2026-12-04 01:20:09"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 2,
+      "end_ayah": 11,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 43.8,
+      "video_id": null,
+      "date": "2026-12-04 06:24:26"
     }
   ]
 }
