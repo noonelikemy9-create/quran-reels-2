@@ -1,6 +1,6 @@
 {
-  "total_generated": 240,
-  "last_reciter_idx": 2,
+  "total_generated": 241,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2404,6 +2404,16 @@
       "duration": 47.8,
       "video_id": null,
       "date": "2026-12-05 00:00:25"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 23,
+      "end_ayah": 28,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 61.4,
+      "video_id": null,
+      "date": "2026-12-05 08:11:22"
     }
   ]
 }
