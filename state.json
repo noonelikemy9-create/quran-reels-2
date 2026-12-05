@@ -1,6 +1,6 @@
 {
-  "total_generated": 242,
-  "last_reciter_idx": 4,
+  "total_generated": 243,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2424,6 +2424,16 @@
       "duration": 51.7,
       "video_id": null,
       "date": "2026-12-05 14:44:39"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 11,
+      "end_ayah": 19,
+      "reciter": "مشاري العفاسي",
+      "duration": 40.9,
+      "video_id": null,
+      "date": "2026-12-05 19:29:51"
     }
   ]
 }
