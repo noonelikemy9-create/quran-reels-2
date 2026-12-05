@@ -1,6 +1,6 @@
 {
-  "total_generated": 241,
-  "last_reciter_idx": 3,
+  "total_generated": 242,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2414,6 +2414,16 @@
       "duration": 61.4,
       "video_id": null,
       "date": "2026-12-05 08:11:22"
+    },
+    {
+      "surah": 2,
+      "surah_name": "البقرة",
+      "start_ayah": 39,
+      "end_ayah": 40,
+      "reciter": "محمود خليل الحصري",
+      "duration": 51.7,
+      "video_id": null,
+      "date": "2026-12-05 14:44:39"
     }
   ]
 }
