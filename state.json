@@ -1,6 +1,6 @@
 {
-  "total_generated": 246,
-  "last_reciter_idx": 8,
+  "total_generated": 247,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2464,6 +2464,16 @@
       "duration": 57.4,
       "video_id": null,
       "date": "2026-12-06 14:46:25"
+    },
+    {
+      "surah": 77,
+      "surah_name": "المرسلات",
+      "start_ayah": 45,
+      "end_ayah": 50,
+      "reciter": "سعد الغامدي",
+      "duration": 41.0,
+      "video_id": null,
+      "date": "2026-12-06 19:30:02"
     }
   ]
 }
