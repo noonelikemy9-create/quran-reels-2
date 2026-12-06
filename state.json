@@ -1,6 +1,6 @@
 {
-  "total_generated": 245,
-  "last_reciter_idx": 7,
+  "total_generated": 246,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2454,6 +2454,16 @@
       "duration": 48.0,
       "video_id": null,
       "date": "2026-12-06 07:56:52"
+    },
+    {
+      "surah": 36,
+      "surah_name": "يس",
+      "start_ayah": 20,
+      "end_ayah": 26,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 57.4,
+      "video_id": null,
+      "date": "2026-12-06 14:46:25"
     }
   ]
 }
