@@ -1,6 +1,6 @@
 {
-  "total_generated": 247,
-  "last_reciter_idx": 9,
+  "total_generated": 248,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2474,6 +2474,16 @@
       "duration": 41.0,
       "video_id": null,
       "date": "2026-12-06 19:30:02"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 30,
+      "end_ayah": 36,
+      "reciter": "ياسر الدوسري",
+      "duration": 47.5,
+      "video_id": null,
+      "date": "2026-12-06 23:28:48"
     }
   ]
 }
