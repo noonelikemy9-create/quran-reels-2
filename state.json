@@ -1,6 +1,6 @@
 {
-  "total_generated": 244,
-  "last_reciter_idx": 6,
+  "total_generated": 245,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2444,6 +2444,16 @@
       "duration": 43.0,
       "video_id": null,
       "date": "2026-12-05 23:21:34"
+    },
+    {
+      "surah": 89,
+      "surah_name": "الفجر",
+      "start_ayah": 22,
+      "end_ayah": 30,
+      "reciter": "سعود الشريم",
+      "duration": 48.0,
+      "video_id": null,
+      "date": "2026-12-06 07:56:52"
     }
   ]
 }
