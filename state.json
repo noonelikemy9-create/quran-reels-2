@@ -1,6 +1,6 @@
 {
-  "total_generated": 249,
-  "last_reciter_idx": 11,
+  "total_generated": 250,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2494,6 +2494,16 @@
       "duration": 50.5,
       "video_id": null,
       "date": "2026-12-07 08:43:17"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 1,
+      "end_ayah": 7,
+      "reciter": "أحمد العجمي",
+      "duration": 32.9,
+      "video_id": null,
+      "date": "2026-12-07 17:35:44"
     }
   ]
 }
