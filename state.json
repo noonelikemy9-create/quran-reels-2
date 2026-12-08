@@ -1,6 +1,6 @@
 {
-  "total_generated": 252,
-  "last_reciter_idx": 0,
+  "total_generated": 253,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2524,6 +2524,16 @@
       "duration": 58.0,
       "video_id": null,
       "date": "2026-12-08 05:47:11"
+    },
+    {
+      "surah": 34,
+      "surah_name": "سبأ",
+      "start_ayah": 17,
+      "end_ayah": 18,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 57.5,
+      "video_id": null,
+      "date": "2026-12-08 11:07:13"
     }
   ]
 }
