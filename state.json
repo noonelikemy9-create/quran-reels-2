@@ -1,6 +1,6 @@
 {
-  "total_generated": 250,
-  "last_reciter_idx": 12,
+  "total_generated": 251,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2504,6 +2504,16 @@
       "duration": 32.9,
       "video_id": null,
       "date": "2026-12-07 17:35:44"
+    },
+    {
+      "surah": 109,
+      "surah_name": "الكافرون",
+      "start_ayah": 2,
+      "end_ayah": 6,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 30.0,
+      "video_id": null,
+      "date": "2026-12-08 00:41:57"
     }
   ]
 }
