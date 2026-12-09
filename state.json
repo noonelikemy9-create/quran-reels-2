@@ -1,6 +1,6 @@
 {
-  "total_generated": 256,
-  "last_reciter_idx": 4,
+  "total_generated": 257,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2564,6 +2564,16 @@
       "duration": 52.7,
       "video_id": null,
       "date": "2026-12-09 02:44:55"
+    },
+    {
+      "surah": 105,
+      "surah_name": "الفيل",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "مشاري العفاسي",
+      "duration": 37.9,
+      "video_id": null,
+      "date": "2026-12-09 11:48:22"
     }
   ]
 }
