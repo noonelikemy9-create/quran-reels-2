@@ -1,6 +1,6 @@
 {
-  "total_generated": 259,
-  "last_reciter_idx": 7,
+  "total_generated": 260,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2594,6 +2594,16 @@
       "duration": 57.4,
       "video_id": null,
       "date": "2026-12-10 01:42:43"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 31.1,
+      "video_id": null,
+      "date": "2026-12-10 06:57:40"
     }
   ]
 }
