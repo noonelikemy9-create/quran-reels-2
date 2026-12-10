@@ -1,6 +1,6 @@
 {
-  "total_generated": 261,
-  "last_reciter_idx": 9,
+  "total_generated": 262,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2614,6 +2614,16 @@
       "duration": 41.9,
       "video_id": null,
       "date": "2026-12-10 14:41:38"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 2,
+      "end_ayah": 17,
+      "reciter": "ياسر الدوسري",
+      "duration": 59.1,
+      "video_id": null,
+      "date": "2026-12-10 21:24:26"
     }
   ]
 }
