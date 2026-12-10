@@ -1,6 +1,6 @@
 {
-  "total_generated": 258,
-  "last_reciter_idx": 6,
+  "total_generated": 259,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2584,6 +2584,16 @@
       "duration": 53.2,
       "video_id": null,
       "date": "2026-12-09 19:28:57"
+    },
+    {
+      "surah": 33,
+      "surah_name": "الأحزاب",
+      "start_ayah": 40,
+      "end_ayah": 46,
+      "reciter": "سعود الشريم",
+      "duration": 57.4,
+      "video_id": null,
+      "date": "2026-12-10 01:42:43"
     }
   ]
 }
