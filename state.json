@@ -1,6 +1,6 @@
 {
-  "total_generated": 264,
-  "last_reciter_idx": 12,
+  "total_generated": 265,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2644,6 +2644,16 @@
       "duration": 51.0,
       "video_id": null,
       "date": "2026-12-11 08:38:23"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 16,
+      "end_ayah": 25,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 48.9,
+      "video_id": null,
+      "date": "2026-12-11 15:32:37"
     }
   ]
 }
