@@ -1,6 +1,6 @@
 {
-  "total_generated": 262,
-  "last_reciter_idx": 10,
+  "total_generated": 263,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2624,6 +2624,16 @@
       "duration": 59.1,
       "video_id": null,
       "date": "2026-12-10 21:24:26"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 8,
+      "end_ayah": 11,
+      "reciter": "ناصر القطامي",
+      "duration": 42.3,
+      "video_id": null,
+      "date": "2026-12-11 04:37:27"
     }
   ]
 }
