@@ -1,6 +1,6 @@
 {
-  "total_generated": 269,
-  "last_reciter_idx": 3,
+  "total_generated": 270,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2694,6 +2694,16 @@
       "duration": 55.4,
       "video_id": null,
       "date": "2026-12-12 15:01:56"
+    },
+    {
+      "surah": 105,
+      "surah_name": "الفيل",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "محمود خليل الحصري",
+      "duration": 43.2,
+      "video_id": null,
+      "date": "2026-12-12 21:04:47"
     }
   ]
 }
