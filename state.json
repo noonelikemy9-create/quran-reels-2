@@ -1,6 +1,6 @@
 {
-  "total_generated": 267,
-  "last_reciter_idx": 1,
+  "total_generated": 268,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2674,6 +2674,16 @@
       "duration": 51.0,
       "video_id": null,
       "date": "2026-12-12 04:28:11"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 19,
+      "end_ayah": 28,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 56.5,
+      "video_id": null,
+      "date": "2026-12-12 08:51:54"
     }
   ]
 }
