@@ -1,6 +1,6 @@
 {
-  "total_generated": 268,
-  "last_reciter_idx": 2,
+  "total_generated": 269,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2684,6 +2684,16 @@
       "duration": 56.5,
       "video_id": null,
       "date": "2026-12-12 08:51:54"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 12,
+      "end_ayah": 17,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 55.4,
+      "video_id": null,
+      "date": "2026-12-12 15:01:56"
     }
   ]
 }
