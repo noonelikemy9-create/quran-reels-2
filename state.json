@@ -1,6 +1,6 @@
 {
-  "total_generated": 271,
-  "last_reciter_idx": 5,
+  "total_generated": 272,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2714,6 +2714,16 @@
       "duration": 59.2,
       "video_id": null,
       "date": "2026-12-13 03:12:25"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 1,
+      "end_ayah": 16,
+      "reciter": "ماهر المعيقلي",
+      "duration": 58.7,
+      "video_id": null,
+      "date": "2026-12-13 06:58:18"
     }
   ]
 }
