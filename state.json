@@ -1,6 +1,6 @@
 {
-  "total_generated": 273,
-  "last_reciter_idx": 7,
+  "total_generated": 274,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2734,6 +2734,16 @@
       "duration": 56.2,
       "video_id": null,
       "date": "2026-12-13 13:42:17"
+    },
+    {
+      "surah": 94,
+      "surah_name": "الشرح",
+      "start_ayah": 3,
+      "end_ayah": 8,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 25.3,
+      "video_id": null,
+      "date": "2026-12-13 20:22:06"
     }
   ]
 }
