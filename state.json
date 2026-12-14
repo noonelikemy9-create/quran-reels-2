@@ -1,6 +1,6 @@
 {
-  "total_generated": 274,
-  "last_reciter_idx": 8,
+  "total_generated": 275,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2744,6 +2744,16 @@
       "duration": 25.3,
       "video_id": null,
       "date": "2026-12-13 20:22:06"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 17,
+      "end_ayah": 25,
+      "reciter": "سعد الغامدي",
+      "duration": 44.2,
+      "video_id": null,
+      "date": "2026-12-14 02:39:25"
     }
   ]
 }
