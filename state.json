@@ -1,6 +1,6 @@
 {
-  "total_generated": 277,
-  "last_reciter_idx": 11,
+  "total_generated": 278,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2774,6 +2774,16 @@
       "duration": 61.5,
       "video_id": null,
       "date": "2026-12-14 14:40:02"
+    },
+    {
+      "surah": 33,
+      "surah_name": "الأحزاب",
+      "start_ayah": 12,
+      "end_ayah": 13,
+      "reciter": "أحمد العجمي",
+      "duration": 45.9,
+      "video_id": null,
+      "date": "2026-12-14 23:26:36"
     }
   ]
 }
