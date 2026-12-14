@@ -1,6 +1,6 @@
 {
-  "total_generated": 275,
-  "last_reciter_idx": 9,
+  "total_generated": 276,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2754,6 +2754,16 @@
       "duration": 44.2,
       "video_id": null,
       "date": "2026-12-14 02:39:25"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 1,
+      "end_ayah": 16,
+      "reciter": "ياسر الدوسري",
+      "duration": 58.0,
+      "video_id": null,
+      "date": "2026-12-14 07:08:32"
     }
   ]
 }
