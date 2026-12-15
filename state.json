@@ -1,6 +1,6 @@
 {
-  "total_generated": 279,
-  "last_reciter_idx": 13,
+  "total_generated": 280,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2794,6 +2794,16 @@
       "duration": 59.7,
       "video_id": null,
       "date": "2026-12-15 08:55:07"
+    },
+    {
+      "surah": 13,
+      "surah_name": "الرعد",
+      "start_ayah": 13,
+      "end_ayah": 14,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 50.4,
+      "video_id": null,
+      "date": "2026-12-15 13:23:29"
     }
   ]
 }
