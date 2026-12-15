@@ -1,6 +1,6 @@
 {
-  "total_generated": 278,
-  "last_reciter_idx": 12,
+  "total_generated": 279,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2784,6 +2784,16 @@
       "duration": 45.9,
       "video_id": null,
       "date": "2026-12-14 23:26:36"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 6,
+      "end_ayah": 15,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 59.7,
+      "video_id": null,
+      "date": "2026-12-15 08:55:07"
     }
   ]
 }
