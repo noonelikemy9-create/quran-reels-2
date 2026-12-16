@@ -1,6 +1,6 @@
 {
-  "total_generated": 281,
-  "last_reciter_idx": 1,
+  "total_generated": 282,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2814,6 +2814,16 @@
       "duration": 53.4,
       "video_id": null,
       "date": "2026-12-15 19:44:56"
+    },
+    {
+      "surah": 112,
+      "surah_name": "الإخلاص",
+      "start_ayah": 2,
+      "end_ayah": 4,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 15.4,
+      "video_id": null,
+      "date": "2026-12-16 01:33:04"
     }
   ]
 }
