@@ -1,6 +1,6 @@
 {
-  "total_generated": 282,
-  "last_reciter_idx": 2,
+  "total_generated": 283,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2824,6 +2824,16 @@
       "duration": 15.4,
       "video_id": null,
       "date": "2026-12-16 01:33:04"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 4,
+      "end_ayah": 11,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 58.1,
+      "video_id": null,
+      "date": "2026-12-16 05:13:04"
     }
   ]
 }
