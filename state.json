@@ -1,6 +1,6 @@
 {
-  "total_generated": 287,
-  "last_reciter_idx": 7,
+  "total_generated": 288,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2874,6 +2874,16 @@
       "duration": 58.8,
       "video_id": null,
       "date": "2026-12-16 20:28:53"
+    },
+    {
+      "surah": 110,
+      "surah_name": "النصر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 26.0,
+      "video_id": null,
+      "date": "2026-12-16 23:30:34"
     }
   ]
 }
