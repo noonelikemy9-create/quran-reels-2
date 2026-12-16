@@ -1,6 +1,6 @@
 {
-  "total_generated": 283,
-  "last_reciter_idx": 3,
+  "total_generated": 284,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2834,6 +2834,16 @@
       "duration": 58.1,
       "video_id": null,
       "date": "2026-12-16 05:13:04"
+    },
+    {
+      "surah": 95,
+      "surah_name": "التين",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "محمود خليل الحصري",
+      "duration": 39.4,
+      "video_id": null,
+      "date": "2026-12-16 08:07:51"
     }
   ]
 }
