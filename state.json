@@ -1,6 +1,6 @@
 {
-  "total_generated": 285,
-  "last_reciter_idx": 5,
+  "total_generated": 286,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2854,6 +2854,16 @@
       "duration": 43.8,
       "video_id": null,
       "date": "2026-12-16 11:53:36"
+    },
+    {
+      "surah": 114,
+      "surah_name": "الناس",
+      "start_ayah": 2,
+      "end_ayah": 6,
+      "reciter": "ماهر المعيقلي",
+      "duration": 23.9,
+      "video_id": null,
+      "date": "2026-12-16 16:20:32"
     }
   ]
 }
