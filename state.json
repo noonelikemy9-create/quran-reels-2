@@ -1,6 +1,6 @@
 {
-  "total_generated": 289,
-  "last_reciter_idx": 9,
+  "total_generated": 290,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2894,6 +2894,16 @@
       "duration": 39.0,
       "video_id": null,
       "date": "2026-12-17 06:17:36"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 6,
+      "end_ayah": 11,
+      "reciter": "ياسر الدوسري",
+      "duration": 41.1,
+      "video_id": null,
+      "date": "2026-12-17 11:56:56"
     }
   ]
 }
