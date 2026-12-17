@@ -1,6 +1,6 @@
 {
-  "total_generated": 291,
-  "last_reciter_idx": 11,
+  "total_generated": 292,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2914,6 +2914,16 @@
       "duration": 49.4,
       "video_id": null,
       "date": "2026-12-17 17:21:48"
+    },
+    {
+      "surah": 64,
+      "surah_name": "التغابن",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "أحمد العجمي",
+      "duration": 60.0,
+      "video_id": null,
+      "date": "2026-12-17 21:23:28"
     }
   ]
 }
