@@ -1,6 +1,6 @@
 {
-  "total_generated": 288,
-  "last_reciter_idx": 8,
+  "total_generated": 289,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2884,6 +2884,16 @@
       "duration": 26.0,
       "video_id": null,
       "date": "2026-12-16 23:30:34"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 4,
+      "end_ayah": 8,
+      "reciter": "سعد الغامدي",
+      "duration": 39.0,
+      "video_id": null,
+      "date": "2026-12-17 06:17:36"
     }
   ]
 }
