@@ -1,6 +1,6 @@
 {
-  "total_generated": 290,
-  "last_reciter_idx": 10,
+  "total_generated": 291,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2904,6 +2904,16 @@
       "duration": 41.1,
       "video_id": null,
       "date": "2026-12-17 11:56:56"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 16,
+      "end_ayah": 26,
+      "reciter": "ناصر القطامي",
+      "duration": 49.4,
+      "video_id": null,
+      "date": "2026-12-17 17:21:48"
     }
   ]
 }
