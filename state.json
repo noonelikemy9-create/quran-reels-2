@@ -1,6 +1,6 @@
 {
-  "total_generated": 293,
-  "last_reciter_idx": 13,
+  "total_generated": 294,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2934,6 +2934,16 @@
       "duration": 59.6,
       "video_id": null,
       "date": "2026-12-18 05:44:52"
+    },
+    {
+      "surah": 24,
+      "surah_name": "النور",
+      "start_ayah": 26,
+      "end_ayah": 27,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 60.2,
+      "video_id": null,
+      "date": "2026-12-18 11:41:09"
     }
   ]
 }
