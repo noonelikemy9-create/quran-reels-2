@@ -1,6 +1,6 @@
 {
-  "total_generated": 294,
-  "last_reciter_idx": 0,
+  "total_generated": 295,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2944,6 +2944,16 @@
       "duration": 60.2,
       "video_id": null,
       "date": "2026-12-18 11:41:09"
+    },
+    {
+      "surah": 106,
+      "surah_name": "قريش",
+      "start_ayah": 2,
+      "end_ayah": 4,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 44.7,
+      "video_id": null,
+      "date": "2026-12-18 16:57:23"
     }
   ]
 }
