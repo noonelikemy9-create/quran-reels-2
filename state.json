@@ -1,6 +1,6 @@
 {
-  "total_generated": 295,
-  "last_reciter_idx": 1,
+  "total_generated": 296,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2954,6 +2954,16 @@
       "duration": 44.7,
       "video_id": null,
       "date": "2026-12-18 16:57:23"
+    },
+    {
+      "surah": 48,
+      "surah_name": "الفتح",
+      "start_ayah": 24,
+      "end_ayah": 25,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 72.1,
+      "video_id": null,
+      "date": "2026-12-18 21:20:17"
     }
   ]
 }
