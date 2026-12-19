@@ -1,6 +1,6 @@
 {
-  "total_generated": 296,
-  "last_reciter_idx": 2,
+  "total_generated": 297,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2964,6 +2964,16 @@
       "duration": 72.1,
       "video_id": null,
       "date": "2026-12-18 21:20:17"
+    },
+    {
+      "surah": 63,
+      "surah_name": "المنافقون",
+      "start_ayah": 10,
+      "end_ayah": 10,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 52.6,
+      "video_id": null,
+      "date": "2026-12-19 05:33:34"
     }
   ]
 }
