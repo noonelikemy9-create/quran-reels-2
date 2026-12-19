@@ -1,6 +1,6 @@
 {
-  "total_generated": 298,
-  "last_reciter_idx": 4,
+  "total_generated": 299,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2984,6 +2984,16 @@
       "duration": 60.4,
       "video_id": null,
       "date": "2026-12-19 11:04:26"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 13,
+      "end_ayah": 18,
+      "reciter": "مشاري العفاسي",
+      "duration": 58.5,
+      "video_id": null,
+      "date": "2026-12-19 16:03:50"
     }
   ]
 }
