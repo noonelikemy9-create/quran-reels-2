@@ -1,6 +1,6 @@
 {
-  "total_generated": 300,
-  "last_reciter_idx": 6,
+  "total_generated": 301,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3004,6 +3004,16 @@
       "duration": 58.9,
       "video_id": null,
       "date": "2026-12-19 20:23:45"
+    },
+    {
+      "surah": 62,
+      "surah_name": "الجمعة",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "سعود الشريم",
+      "duration": 51.4,
+      "video_id": null,
+      "date": "2026-12-20 05:27:17"
     }
   ]
 }
