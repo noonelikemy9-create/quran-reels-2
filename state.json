@@ -1,6 +1,6 @@
 {
-  "total_generated": 301,
-  "last_reciter_idx": 7,
+  "total_generated": 302,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3014,6 +3014,16 @@
       "duration": 51.4,
       "video_id": null,
       "date": "2026-12-20 05:27:17"
+    },
+    {
+      "surah": 40,
+      "surah_name": "غافر",
+      "start_ayah": 54,
+      "end_ayah": 57,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 49.4,
+      "video_id": null,
+      "date": "2026-12-20 11:11:19"
     }
   ]
 }
