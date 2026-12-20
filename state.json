@@ -1,6 +1,6 @@
 {
-  "total_generated": 303,
-  "last_reciter_idx": 9,
+  "total_generated": 304,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3034,6 +3034,16 @@
       "duration": 54.2,
       "video_id": null,
       "date": "2026-12-20 16:19:52"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 13,
+      "end_ayah": 18,
+      "reciter": "ياسر الدوسري",
+      "duration": 42.3,
+      "video_id": null,
+      "date": "2026-12-20 20:38:48"
     }
   ]
 }
