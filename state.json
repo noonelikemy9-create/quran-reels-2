@@ -1,6 +1,6 @@
 {
-  "total_generated": 305,
-  "last_reciter_idx": 11,
+  "total_generated": 306,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3054,6 +3054,16 @@
       "duration": 60.6,
       "video_id": null,
       "date": "2026-12-21 06:01:28"
+    },
+    {
+      "surah": 44,
+      "surah_name": "الدخان",
+      "start_ayah": 22,
+      "end_ayah": 28,
+      "reciter": "أحمد العجمي",
+      "duration": 55.9,
+      "video_id": null,
+      "date": "2026-12-21 13:34:30"
     }
   ]
 }
