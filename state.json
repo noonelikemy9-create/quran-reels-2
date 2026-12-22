@@ -1,6 +1,6 @@
 {
-  "total_generated": 309,
-  "last_reciter_idx": 1,
+  "total_generated": 310,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3094,6 +3094,16 @@
       "duration": 59.7,
       "video_id": null,
       "date": "2026-12-22 06:58:20"
+    },
+    {
+      "surah": 109,
+      "surah_name": "الكافرون",
+      "start_ayah": 1,
+      "end_ayah": 6,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 39.5,
+      "video_id": null,
+      "date": "2026-12-22 13:01:16"
     }
   ]
 }
