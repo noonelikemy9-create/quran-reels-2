@@ -1,6 +1,6 @@
 {
-  "total_generated": 308,
-  "last_reciter_idx": 0,
+  "total_generated": 309,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3084,6 +3084,16 @@
       "duration": 31.6,
       "video_id": null,
       "date": "2026-12-21 23:39:52"
+    },
+    {
+      "surah": 101,
+      "surah_name": "القارعة",
+      "start_ayah": 4,
+      "end_ayah": 10,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 59.7,
+      "video_id": null,
+      "date": "2026-12-22 06:58:20"
     }
   ]
 }
