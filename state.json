@@ -1,6 +1,6 @@
 {
-  "total_generated": 310,
-  "last_reciter_idx": 2,
+  "total_generated": 311,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3104,6 +3104,16 @@
       "duration": 39.5,
       "video_id": null,
       "date": "2026-12-22 13:01:16"
+    },
+    {
+      "surah": 5,
+      "surah_name": "المائدة",
+      "start_ayah": 115,
+      "end_ayah": 115,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 42.6,
+      "video_id": null,
+      "date": "2026-12-22 18:11:08"
     }
   ]
 }
