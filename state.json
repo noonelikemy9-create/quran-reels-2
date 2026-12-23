@@ -1,6 +1,6 @@
 {
-  "total_generated": 315,
-  "last_reciter_idx": 7,
+  "total_generated": 316,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3154,6 +3154,16 @@
       "duration": 56.2,
       "video_id": null,
       "date": "2026-12-23 18:08:52"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 1,
+      "end_ayah": 11,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 55.0,
+      "video_id": null,
+      "date": "2026-12-23 22:01:34"
     }
   ]
 }
