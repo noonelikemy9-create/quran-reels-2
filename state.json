@@ -1,6 +1,6 @@
 {
-  "total_generated": 312,
-  "last_reciter_idx": 4,
+  "total_generated": 313,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3124,6 +3124,16 @@
       "duration": 56.8,
       "video_id": null,
       "date": "2026-12-22 22:09:19"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 16,
+      "end_ayah": 19,
+      "reciter": "مشاري العفاسي",
+      "duration": 38.6,
+      "video_id": null,
+      "date": "2026-12-23 06:23:17"
     }
   ]
 }
