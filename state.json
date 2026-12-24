@@ -1,6 +1,6 @@
 {
-  "total_generated": 318,
-  "last_reciter_idx": 10,
+  "total_generated": 319,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3184,6 +3184,16 @@
       "duration": 58.9,
       "video_id": null,
       "date": "2026-12-24 12:50:04"
+    },
+    {
+      "surah": 38,
+      "surah_name": "ص",
+      "start_ayah": 12,
+      "end_ayah": 17,
+      "reciter": "ناصر القطامي",
+      "duration": 58.0,
+      "video_id": null,
+      "date": "2026-12-24 17:55:40"
     }
   ]
 }
