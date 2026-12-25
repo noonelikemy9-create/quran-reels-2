@@ -1,6 +1,6 @@
 {
-  "total_generated": 322,
-  "last_reciter_idx": 0,
+  "total_generated": 323,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3224,6 +3224,16 @@
       "duration": 56.8,
       "video_id": null,
       "date": "2026-12-25 12:38:58"
+    },
+    {
+      "surah": 85,
+      "surah_name": "البروج",
+      "start_ayah": 3,
+      "end_ayah": 7,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 45.1,
+      "video_id": null,
+      "date": "2026-12-25 17:56:53"
     }
   ]
 }
