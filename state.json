@@ -1,6 +1,6 @@
 {
-  "total_generated": 323,
-  "last_reciter_idx": 1,
+  "total_generated": 324,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3234,6 +3234,16 @@
       "duration": 45.1,
       "video_id": null,
       "date": "2026-12-25 17:56:53"
+    },
+    {
+      "surah": 49,
+      "surah_name": "الحجرات",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 48.3,
+      "video_id": null,
+      "date": "2026-12-25 22:02:00"
     }
   ]
 }
