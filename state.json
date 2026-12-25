@@ -1,6 +1,6 @@
 {
-  "total_generated": 321,
-  "last_reciter_idx": 13,
+  "total_generated": 322,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3214,6 +3214,16 @@
       "duration": 14.4,
       "video_id": null,
       "date": "2026-12-25 06:35:45"
+    },
+    {
+      "surah": 19,
+      "surah_name": "مريم",
+      "start_ayah": 33,
+      "end_ayah": 36,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 56.8,
+      "video_id": null,
+      "date": "2026-12-25 12:38:58"
     }
   ]
 }
