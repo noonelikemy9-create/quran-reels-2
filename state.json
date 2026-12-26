@@ -1,6 +1,6 @@
 {
-  "total_generated": 325,
-  "last_reciter_idx": 3,
+  "total_generated": 326,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3254,6 +3254,16 @@
       "duration": 61.2,
       "video_id": null,
       "date": "2026-12-26 06:24:40"
+    },
+    {
+      "surah": 4,
+      "surah_name": "النساء",
+      "start_ayah": 78,
+      "end_ayah": 78,
+      "reciter": "محمود خليل الحصري",
+      "duration": 64.7,
+      "video_id": null,
+      "date": "2026-12-26 12:01:07"
     }
   ]
 }
