@@ -1,6 +1,6 @@
 {
-  "total_generated": 326,
-  "last_reciter_idx": 4,
+  "total_generated": 327,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3264,6 +3264,16 @@
       "duration": 64.7,
       "video_id": null,
       "date": "2026-12-26 12:01:07"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 8,
+      "end_ayah": 18,
+      "reciter": "مشاري العفاسي",
+      "duration": 55.4,
+      "video_id": null,
+      "date": "2026-12-26 16:59:56"
     }
   ]
 }
