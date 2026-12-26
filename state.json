@@ -1,6 +1,6 @@
 {
-  "total_generated": 324,
-  "last_reciter_idx": 2,
+  "total_generated": 325,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3244,6 +3244,16 @@
       "duration": 48.3,
       "video_id": null,
       "date": "2026-12-25 22:02:00"
+    },
+    {
+      "surah": 15,
+      "surah_name": "الحجر",
+      "start_ayah": 60,
+      "end_ayah": 64,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 61.2,
+      "video_id": null,
+      "date": "2026-12-26 06:24:40"
     }
   ]
 }
