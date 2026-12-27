@@ -1,6 +1,6 @@
 {
-  "total_generated": 328,
-  "last_reciter_idx": 6,
+  "total_generated": 329,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3284,6 +3284,16 @@
       "duration": 29.1,
       "video_id": null,
       "date": "2026-12-26 20:59:49"
+    },
+    {
+      "surah": 91,
+      "surah_name": "الشمس",
+      "start_ayah": 5,
+      "end_ayah": 15,
+      "reciter": "سعود الشريم",
+      "duration": 40.5,
+      "video_id": null,
+      "date": "2026-12-27 06:09:55"
     }
   ]
 }
