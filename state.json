@@ -1,6 +1,6 @@
 {
-  "total_generated": 329,
-  "last_reciter_idx": 7,
+  "total_generated": 330,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3294,6 +3294,16 @@
       "duration": 40.5,
       "video_id": null,
       "date": "2026-12-27 06:09:55"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 7,
+      "end_ayah": 8,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 40.7,
+      "video_id": null,
+      "date": "2026-12-27 12:08:34"
     }
   ]
 }
