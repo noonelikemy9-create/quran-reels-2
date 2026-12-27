@@ -1,6 +1,6 @@
 {
-  "total_generated": 331,
-  "last_reciter_idx": 9,
+  "total_generated": 332,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3314,6 +3314,16 @@
       "duration": 42.3,
       "video_id": null,
       "date": "2026-12-27 17:32:00"
+    },
+    {
+      "surah": 102,
+      "surah_name": "التكاثر",
+      "start_ayah": 2,
+      "end_ayah": 8,
+      "reciter": "ياسر الدوسري",
+      "duration": 41.1,
+      "video_id": null,
+      "date": "2026-12-27 21:31:14"
     }
   ]
 }
