@@ -1,6 +1,6 @@
 {
-  "total_generated": 333,
-  "last_reciter_idx": 11,
+  "total_generated": 334,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3334,6 +3334,16 @@
       "duration": 57.4,
       "video_id": null,
       "date": "2026-12-28 07:06:13"
+    },
+    {
+      "surah": 68,
+      "surah_name": "القلم",
+      "start_ayah": 34,
+      "end_ayah": 40,
+      "reciter": "أحمد العجمي",
+      "duration": 55.3,
+      "video_id": null,
+      "date": "2026-12-28 14:52:45"
     }
   ]
 }
