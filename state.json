@@ -1,6 +1,6 @@
 {
-  "total_generated": 336,
-  "last_reciter_idx": 0,
+  "total_generated": 337,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3364,6 +3364,16 @@
       "duration": 57.9,
       "video_id": null,
       "date": "2026-12-29 01:11:20"
+    },
+    {
+      "surah": 64,
+      "surah_name": "التغابن",
+      "start_ayah": 10,
+      "end_ayah": 11,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 77.5,
+      "video_id": null,
+      "date": "2026-12-29 07:37:56"
     }
   ]
 }
