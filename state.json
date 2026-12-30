@@ -1,6 +1,6 @@
 {
-  "total_generated": 341,
-  "last_reciter_idx": 5,
+  "total_generated": 342,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3414,6 +3414,16 @@
       "duration": 54.5,
       "video_id": null,
       "date": "2026-12-30 06:57:14"
+    },
+    {
+      "surah": 4,
+      "surah_name": "النساء",
+      "start_ayah": 108,
+      "end_ayah": 110,
+      "reciter": "ماهر المعيقلي",
+      "duration": 58.5,
+      "video_id": null,
+      "date": "2026-12-30 13:14:39"
     }
   ]
 }
