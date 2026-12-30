@@ -1,6 +1,6 @@
 {
-  "total_generated": 342,
-  "last_reciter_idx": 6,
+  "total_generated": 343,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3424,6 +3424,16 @@
       "duration": 58.5,
       "video_id": null,
       "date": "2026-12-30 13:14:39"
+    },
+    {
+      "surah": 45,
+      "surah_name": "الجاثية",
+      "start_ayah": 19,
+      "end_ayah": 22,
+      "reciter": "سعود الشريم",
+      "duration": 50.6,
+      "video_id": null,
+      "date": "2026-12-30 18:42:43"
     }
   ]
 }
