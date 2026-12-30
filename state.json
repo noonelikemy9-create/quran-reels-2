@@ -1,6 +1,6 @@
 {
-  "total_generated": 340,
-  "last_reciter_idx": 4,
+  "total_generated": 341,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3404,6 +3404,16 @@
       "duration": 43.2,
       "video_id": null,
       "date": "2026-12-29 22:51:24"
+    },
+    {
+      "surah": 6,
+      "surah_name": "الأنعام",
+      "start_ayah": 125,
+      "end_ayah": 126,
+      "reciter": "مشاري العفاسي",
+      "duration": 54.5,
+      "video_id": null,
+      "date": "2026-12-30 06:57:14"
     }
   ]
 }
