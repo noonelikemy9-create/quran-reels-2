@@ -1,6 +1,6 @@
 {
-  "total_generated": 343,
-  "last_reciter_idx": 7,
+  "total_generated": 344,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3434,6 +3434,16 @@
       "duration": 50.6,
       "video_id": null,
       "date": "2026-12-30 18:42:43"
+    },
+    {
+      "surah": 111,
+      "surah_name": "المسد",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 28.8,
+      "video_id": null,
+      "date": "2026-12-30 22:51:19"
     }
   ]
 }
