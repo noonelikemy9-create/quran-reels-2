@@ -1,6 +1,6 @@
 {
-  "total_generated": 346,
-  "last_reciter_idx": 10,
+  "total_generated": 347,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3464,6 +3464,16 @@
       "duration": 54.5,
       "video_id": null,
       "date": "2026-12-31 13:31:22"
+    },
+    {
+      "surah": 22,
+      "surah_name": "الحج",
+      "start_ayah": 57,
+      "end_ayah": 59,
+      "reciter": "ناصر القطامي",
+      "duration": 57.9,
+      "video_id": null,
+      "date": "2026-12-31 18:59:38"
     }
   ]
 }
