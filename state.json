@@ -1,6 +1,6 @@
 {
-  "total_generated": 345,
-  "last_reciter_idx": 9,
+  "total_generated": 346,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3454,6 +3454,16 @@
       "duration": 58.8,
       "video_id": null,
       "date": "2026-12-31 07:00:04"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 2,
+      "end_ayah": 8,
+      "reciter": "ياسر الدوسري",
+      "duration": 54.5,
+      "video_id": null,
+      "date": "2026-12-31 13:31:22"
     }
   ]
 }
