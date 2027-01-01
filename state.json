@@ -1,6 +1,6 @@
 {
-  "total_generated": 351,
-  "last_reciter_idx": 1,
+  "total_generated": 352,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3514,6 +3514,16 @@
       "duration": 59.0,
       "video_id": null,
       "date": "2027-01-01 19:05:23"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 2,
+      "end_ayah": 13,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 60.7,
+      "video_id": null,
+      "date": "2027-01-01 22:53:22"
     }
   ]
 }
