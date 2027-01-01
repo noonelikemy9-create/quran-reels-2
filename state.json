@@ -1,6 +1,6 @@
 {
-  "total_generated": 348,
-  "last_reciter_idx": 12,
+  "total_generated": 349,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3484,6 +3484,16 @@
       "duration": 15.4,
       "video_id": null,
       "date": "2026-12-31 22:43:35"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 19,
+      "end_ayah": 32,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 61.1,
+      "video_id": null,
+      "date": "2027-01-01 07:24:05"
     }
   ]
 }
