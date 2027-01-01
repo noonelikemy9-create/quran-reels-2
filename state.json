@@ -1,6 +1,6 @@
 {
-  "total_generated": 349,
-  "last_reciter_idx": 13,
+  "total_generated": 350,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3494,6 +3494,16 @@
       "duration": 61.1,
       "video_id": null,
       "date": "2027-01-01 07:24:05"
+    },
+    {
+      "surah": 31,
+      "surah_name": "لقمان",
+      "start_ayah": 15,
+      "end_ayah": 16,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 56.6,
+      "video_id": null,
+      "date": "2027-01-01 13:59:57"
     }
   ]
 }
