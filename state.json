@@ -1,6 +1,6 @@
 {
-  "total_generated": 350,
-  "last_reciter_idx": 0,
+  "total_generated": 351,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3504,6 +3504,16 @@
       "duration": 56.6,
       "video_id": null,
       "date": "2027-01-01 13:59:57"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 2,
+      "end_ayah": 7,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 59.0,
+      "video_id": null,
+      "date": "2027-01-01 19:05:23"
     }
   ]
 }
