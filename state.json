@@ -1,6 +1,6 @@
 {
-  "total_generated": 354,
-  "last_reciter_idx": 4,
+  "total_generated": 355,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3544,6 +3544,16 @@
       "duration": 39.9,
       "video_id": null,
       "date": "2027-01-02 12:40:06"
+    },
+    {
+      "surah": 25,
+      "surah_name": "الفرقان",
+      "start_ayah": 34,
+      "end_ayah": 36,
+      "reciter": "مشاري العفاسي",
+      "duration": 46.1,
+      "video_id": null,
+      "date": "2027-01-02 17:34:26"
     }
   ]
 }
