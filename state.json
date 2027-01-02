@@ -1,6 +1,6 @@
 {
-  "total_generated": 352,
-  "last_reciter_idx": 2,
+  "total_generated": 353,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3524,6 +3524,16 @@
       "duration": 60.7,
       "video_id": null,
       "date": "2027-01-01 22:53:22"
+    },
+    {
+      "surah": 44,
+      "surah_name": "الدخان",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 58.3,
+      "video_id": null,
+      "date": "2027-01-02 06:56:41"
     }
   ]
 }
