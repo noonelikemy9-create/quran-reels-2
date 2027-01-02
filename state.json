@@ -1,6 +1,6 @@
 {
-  "total_generated": 353,
-  "last_reciter_idx": 3,
+  "total_generated": 354,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3534,6 +3534,16 @@
       "duration": 58.3,
       "video_id": null,
       "date": "2027-01-02 06:56:41"
+    },
+    {
+      "surah": 35,
+      "surah_name": "فاطر",
+      "start_ayah": 45,
+      "end_ayah": 45,
+      "reciter": "محمود خليل الحصري",
+      "duration": 39.9,
+      "video_id": null,
+      "date": "2027-01-02 12:40:06"
     }
   ]
 }
